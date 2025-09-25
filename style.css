@@ -1,0 +1,141 @@
+/* Styling Umum */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa; /* Latar belakang sangat terang */
+    color: #343a40;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header dan Hero Section (Tampilan Utama) */
+.hero {
+    background: linear-gradient(rgba(0, 123, 255, 0.8), rgba(0, 86, 179, 0.8)), url('img/header-bg.jpg') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 5px;
+    font-weight: 300;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* Navigasi */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 500;
+    font-size: 1.1em;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s;
+}
+
+.navbar a:hover {
+    border-bottom: 2px solid #ffc107; /* Garis bawah kuning cerah */
+}
+
+/* Konten Section */
+.section {
+    padding: 40px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.section h2 {
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 40px;
+    font-size: 2.2em;
+    font-weight: 400;
+}
+
+.icon {
+    margin-right: 10px;
+    color: #28a745; /* Ikon hijau */
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid #007bff;
+}
+.card h3 {
+    color: #495057;
+    margin-top: 0;
+}
+.period {
+    color: #6c757d;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Timeline Pendidikan */
+.timeline {
+    border-left: 3px solid #ced4da;
+    padding-left: 20px;
+}
+.timeline-item {
+    position: relative;
+    padding-bottom: 30px;
+}
+.timeline-item:before {
+    content: '';
+    position: absolute;
+    left: -29px;
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    background: #007bff;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+.timeline-item h4 {
+    margin: 0 0 5px 0;
+    color: #007bff;
+}
+
+/* Galeri */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Pastikan gambar terisi penuh */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s;
+}
+.gallery img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #343a40;
+    color: #adb5bd;
+    margin-top: 40px;
+}
